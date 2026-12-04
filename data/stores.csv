@@ -1,0 +1,11 @@
+store_id,store_name,city,state,store_type
+ST001,Retail Store 1,Chennai,Telangana,Mall
+ST002,Retail Store 2,Vijayawada,Karnataka,Urban
+ST003,Retail Store 3,Hyderabad,Karnataka,Suburban
+ST004,Retail Store 4,Chennai,Andhra Pradesh,Suburban
+ST005,Retail Store 5,Mumbai,Telangana,Suburban
+ST006,Retail Store 6,Hyderabad,Maharashtra,Urban
+ST007,Retail Store 7,Mumbai,Tamil Nadu,Suburban
+ST008,Retail Store 8,Mumbai,Maharashtra,Urban
+ST009,Retail Store 9,Vijayawada,Karnataka,Mall
+ST010,Retail Store 10,Bengaluru,Karnataka,Mall

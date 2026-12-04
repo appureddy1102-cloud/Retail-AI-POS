@@ -1,0 +1,68 @@
+support,itemsets,length
+0.0715,frozenset({'Rice PROD00150'}),1
+0.071,frozenset({'Salt PROD00561'}),1
+0.0709,frozenset({'Cooking Oil PROD00125'}),1
+0.0662,frozenset({'Hair Oil PROD01527'}),1
+0.066,frozenset({'Conditioner PROD00151'}),1
+0.0659,frozenset({'Shampoo PROD01510'}),1
+0.164,frozenset({'Milk PROD00040'}),1
+0.0822,frozenset({'Sugar PROD00527'}),1
+0.0822,frozenset({'Tea PROD00513'}),1
+0.1562,frozenset({'USB Cable PROD00032'}),1
+0.078,frozenset({'Earphones PROD00190'}),1
+0.078,frozenset({'Charger PROD00536'}),1
+0.1562,frozenset({'Socks PROD00154'}),1
+0.0813,frozenset({'T-Shirt PROD00050'}),1
+0.0811,frozenset({'Jeans PROD00241'}),1
+0.0757,frozenset({'Shoes PROD00105'}),1
+0.0753,frozenset({'Belt PROD00126'}),1
+0.083,frozenset({'Butter PROD00579'}),1
+0.0826,frozenset({'Bread PROD00218'}),1
+0.0722,frozenset({'Detergent PROD00610'}),1
+0.0719,frozenset({'Dishwash Liquid PROD00551'}),1
+0.0717,frozenset({'Floor Cleaner PROD00092'}),1
+0.0731,frozenset({'Toothpaste PROD00263'}),1
+0.0731,frozenset({'Toothbrush PROD00284'}),1
+0.0729,frozenset({'Soap PROD00002'}),1
+0.0784,frozenset({'Headphones PROD00011'}),1
+0.0784,frozenset({'Power Bank PROD00003'}),1
+0.0708,"frozenset({'Salt PROD00561', 'Rice PROD00150'})",2
+0.0708,"frozenset({'Salt PROD00561', 'Cooking Oil PROD00125'})",2
+0.0708,"frozenset({'Rice PROD00150', 'Cooking Oil PROD00125'})",2
+0.0708,"frozenset({'Salt PROD00561', 'Rice PROD00150', 'Cooking Oil PROD00125'})",3
+0.0658,"frozenset({'Hair Oil PROD01527', 'Conditioner PROD00151'})",2
+0.0658,"frozenset({'Shampoo PROD01510', 'Conditioner PROD00151'})",2
+0.0658,"frozenset({'Hair Oil PROD01527', 'Shampoo PROD01510'})",2
+0.0658,"frozenset({'Hair Oil PROD01527', 'Shampoo PROD01510', 'Conditioner PROD00151'})",3
+0.0817,"frozenset({'Milk PROD00040', 'Sugar PROD00527'})",2
+0.0817,"frozenset({'Tea PROD00513', 'Sugar PROD00527'})",2
+0.0817,"frozenset({'Milk PROD00040', 'Tea PROD00513'})",2
+0.0817,"frozenset({'Milk PROD00040', 'Tea PROD00513', 'Sugar PROD00527'})",3
+0.0777,"frozenset({'Earphones PROD00190', 'USB Cable PROD00032'})",2
+0.0777,"frozenset({'Earphones PROD00190', 'Charger PROD00536'})",2
+0.0777,"frozenset({'Charger PROD00536', 'USB Cable PROD00032'})",2
+0.0777,"frozenset({'Charger PROD00536', 'Earphones PROD00190', 'USB Cable PROD00032'})",3
+0.0809,"frozenset({'Socks PROD00154', 'T-Shirt PROD00050'})",2
+0.0809,"frozenset({'Jeans PROD00241', 'T-Shirt PROD00050'})",2
+0.0809,"frozenset({'Jeans PROD00241', 'Socks PROD00154'})",2
+0.0809,"frozenset({'Jeans PROD00241', 'T-Shirt PROD00050', 'Socks PROD00154'})",3
+0.0751,"frozenset({'Socks PROD00154', 'Shoes PROD00105'})",2
+0.0751,"frozenset({'Shoes PROD00105', 'Belt PROD00126'})",2
+0.0751,"frozenset({'Socks PROD00154', 'Belt PROD00126'})",2
+0.0751,"frozenset({'Socks PROD00154', 'Shoes PROD00105', 'Belt PROD00126'})",3
+0.0823,"frozenset({'Butter PROD00579', 'Milk PROD00040'})",2
+0.0823,"frozenset({'Butter PROD00579', 'Bread PROD00218'})",2
+0.0823,"frozenset({'Milk PROD00040', 'Bread PROD00218'})",2
+0.0823,"frozenset({'Butter PROD00579', 'Milk PROD00040', 'Bread PROD00218'})",3
+0.0715,"frozenset({'Dishwash Liquid PROD00551', 'Detergent PROD00610'})",2
+0.0715,"frozenset({'Dishwash Liquid PROD00551', 'Floor Cleaner PROD00092'})",2
+0.0715,"frozenset({'Detergent PROD00610', 'Floor Cleaner PROD00092'})",2
+0.0715,"frozenset({'Dishwash Liquid PROD00551', 'Detergent PROD00610', 'Floor Cleaner PROD00092'})",3
+0.0727,"frozenset({'Toothpaste PROD00263', 'Toothbrush PROD00284'})",2
+0.0727,"frozenset({'Soap PROD00002', 'Toothbrush PROD00284'})",2
+0.0727,"frozenset({'Toothpaste PROD00263', 'Soap PROD00002'})",2
+0.0727,"frozenset({'Toothpaste PROD00263', 'Soap PROD00002', 'Toothbrush PROD00284'})",3
+0.0782,"frozenset({'Headphones PROD00011', 'USB Cable PROD00032'})",2
+0.0782,"frozenset({'Power Bank PROD00003', 'Headphones PROD00011'})",2
+0.0782,"frozenset({'Power Bank PROD00003', 'USB Cable PROD00032'})",2
+0.0782,"frozenset({'Power Bank PROD00003', 'Headphones PROD00011', 'USB Cable PROD00032'})",3

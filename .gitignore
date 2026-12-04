@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+retail_pos.db
+retail_pos_backup.db
+*.db
+.streamlit/secrets.toml
+.env
