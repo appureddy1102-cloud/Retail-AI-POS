@@ -498,7 +498,22 @@ This project is available for educational and portfolio demonstration purposes. 
 
 
 
-\---
+\---## 📸 Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.webp)
+
+### POS Terminal
+![POS Terminal](screenshots/pos-terminal.webp)
+
+### Inventory
+![Inventory](screenshots/inventory.webp)
+
+### Basket Analysis
+![Basket Analysis](screenshots/basket-analysis.webp)
+
+### Analytics
+![Analytics](screenshots/analytics.webp)
 
 
 
