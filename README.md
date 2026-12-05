@@ -514,8 +514,45 @@ This project is available for educational and portfolio demonstration purposes. 
 
 ### Analytics
 ![Analytics](screenshots/analytics.webp)
+   ## 📸 Application Screenshots
 
+The following screenshots demonstrate the main modules and interface of the Retail AI POS application.
 
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.webp)
+
+### 2. POS Terminal
+![POS Terminal](screenshots/pos-terminal.webp)
+
+### 3. Transactions
+![Transactions](screenshots/transactions.webp)
+
+### 4. Products
+![Products](screenshots/products.webp)
+
+### 5. Inventory Management
+![Inventory](screenshots/inventory.webp)
+
+### 6. Promotions
+![Promotions](screenshots/promotions.webp)
+
+### 7. Basket Analysis
+![Basket Analysis](screenshots/basket-analysis.webp)
+
+### 8. Customer Management
+![Customers](screenshots/customers.webp)
+
+### 9. Cashier Management
+![Cashiers](screenshots/cashiers.webp)
+
+### 10. Store Management
+![Stores](screenshots/stores.webp)
+
+### 11. Analytics
+![Analytics](screenshots/analytics.webp)
+
+### 12. Reports
+![Reports](screenshots/reports.webp) 
 
 ⭐ If you find this project interesting, consider starring the repository!
 
